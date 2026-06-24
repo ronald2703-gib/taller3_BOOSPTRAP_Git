@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller 3 - Ronald Luna</title>
+    <link rel="shortcut icon" href="../assets/img/61064105-animals-on-the-planet-animal-shelter-wildlife-sanctuary-world-environment-day-vector.jpg" type="image/x-icon">
+
+    <meta name="author" content="Ronald Fernando Luna Vidarte">
+    <meta name="description" content="Exploración">
+    <meta name="keywords" content="HTML, CSS, Maquetación, Taller 3, Desarrollo Web">
+
+    <meta name="theme-color" content="#000000">
+    <meta name="MobileOptimized" content="width">
+    <meta name="HandheldFriendly" content="true">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../assets/css/bootstrap.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-sm bg-black navbar-dark sticky-top">
+            <div class="container-fluid">  
+                <a class="navbar-brand" href="#">
+                    <i class="bi bi-leaf-fill" style="font-size: 2rem; color: rgb(51, 212, 97);"></i>
+                    <strong>APP</strong>Natural
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav w-100">
+                        <li class="nav-item">
+                            <a class="nav-link" href="tables.html">
+                                <i class="bi bi-table" style="font-size: 1rem; color: rgb(254, 254, 254);"></i>  tablas
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="forms.html">
+                                <i class="bi bi-menu-button-wide-fill" style="font-size: 1rem; color: rgb(248, 255, 252);"></i>  formularios
+                            </a>
+                        </li>
+                        <li class="nav-item">  
+                            <a class="nav-link" href="git_house.html">
+                                <i class="bi bi-gitlab" style="font-size: 1rem; color: rgb(242, 252, 244);"></i>  G_github
+                            </a>
+                        </li>
+                         <li class="nav-item ms-auto " style="border-radius: 10px; background: linear-gradient(to right, #12798b ,#017520);">  
+                            <a class="nav-link " href="../index.html">
+                               <strong class=" "> <i class="bi bi-house-heart-fill " style="font-size: 1rem; color: rgb(255, 255, 255);"></i> Salir</strong>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+   <main>
+    <p class="h4 shadow-lg text-white p-3" style="background: linear-gradient(to right, #10511c, #0376b9); border-radius: 0px; text-align: center; margin-bottom: 0;"><i class="bi bi-git"></i> Guide Github<strong class=""> ADSO</strong></p>
+ 
+    <div class="container my-4">
+
+        <div class="p-4 mb-4 bg-white border rounded shadow-sm border-black">
+            <div class="p-2 px-3 mb-3 rounded fw-bold text-white bg-dark shadow-lg" style="background:linear-gradient(to right, #000000, #159bcc);">
+                 Estructura del proyecto según la imagen
+            </div>
+            <p class="small">El proyecto tiene una estructura organizada para un sitio web de varias páginas:</p>
+            
+            <pre class="p-3 bg-dark text-light rounded small mb-3">taller3/
+├── app/
+│   ├── forms.html
+│   ├── tables.html
+│   └── github.html
+├── assets/
+│   ├── css/
+│   ├── img/
+│   └── js/
+├── index.html
+└── README.md</pre>
+            <hr>
+            
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped align-middle small ">
+                    <thead class="table-primary text-dark border-secondary-subtle">
+                        <tr>
+                            <th class="fw-bold py-2 text-white" style="width: 30%;background: linear-gradient(to right, #000000, #36aee1);">Elemento</th>
+                            <th class="fw-bold py-2 text-white" style="background: linear-gradient(to right, #000000, #32b2e5);"> Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody class="table-group-divider small">
+                        <tr>
+                            <td class="text-danger font-monospace fw-semibold">app/forms.html</td>
+                            <td>Página destinada a formularios.</td>
+                        </tr>
+                        <tr>
+                            <td class="text-danger font-monospace fw-semibold">app/tables.html</td>
+                            <td>Página destinada a tablas.</td>
+                        </tr>
+                        <tr>
+                            <td class="text-danger font-monospace fw-semibold">app/github.html</td>
+                            <td>Página destinada a la información guía para el manejo en GitHub.</td>
+                        </tr>
+                        <tr>
+                            <td class="text-danger font-monospace fw-semibold">app/assets/css</td>
+                            <td>Carpeta para archivos de estilos CSS, si el proyecto los requiere.</td>
+                        </tr>
+                        <tr>
+                            <td class="text-danger font-monospace fw-semibold">app/assets/img</td>
+                            <td>Carpeta para imágenes del proyecto.</td>
+                        </tr>
+                        <tr>
+                            <td class="text-danger font-monospace fw-semibold">app/assets/js</td>
+                            <td>Carpeta para archivos JavaScript.</td>
+                        </tr>
+                        <tr>
+                            <td class="text-danger font-monospace fw-semibold">README.md</td>
+                            <td>Archivo README con documentación.</td>
+                        </tr>
+                        <tr>
+                            <td class="text-danger font-monospace fw-semibold">index.html</td>
+                            <td>Página principal del proyecto.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="p-2 px-3 mb-4 rounded text-white" style="background: linear-gradient(to right, #000000, #35b2f1);">
+            <p class="mb-0"><strong>nota: </strong>esta guia es solo bootstrap para diseño Visual</p>
+        </div>
+
+        <div class="p-4 mb-4 bg-white border rounded shadow-sm border-black">
+            <div class="p-2 px-3 mb-3 rounded fw-bold text-white " style="background: linear-gradient(to right, #000000, #3fb9e6);">
+                 Requisitos iniciales
+            </div>
+            <ul class="list-group list-group-flush border rounded">
+                <li class="list-group-item">✓ Tener una cuenta activa en GitHub.</li>
+                <li class="list-group-item">✓ Tener instalado Git en el computador.</li>
+                <li class="list-group-item">✓ Tener instalado Visual Studio Code.</li>
+            </ul>
+        </div>
+
+        <div class="p-4 mb-4 bg-white border rounded shadow-sm border-black">
+            <div class="p-2 px-3 mb-3 rounded fw-bold text-white " style="background: linear-gradient(to right, #000000, #2ebbfc);">
+                 Configuración de Git desde Visual Studio Code
+            </div>
+            <p class="small">Abre la terminal integrada de Visual Studio Code:</p>
+            <div class="p-2 bg-light border-start border-success border-4 rounded mb-3 font-monospace small bg-body-secondary">
+                <strong>Menú:</strong> Terminal → New Terminal
+            </div>
+            <p class="small mb-2">Configura tu nombre y correo:</p>
+            <pre class="p-3 bg-dark text-light rounded font-monospace small">git config --global user.name "Tu Nombre"
+git config --global user.email "tu_correo@email.com"</pre>
+        </div>
+
+        <div class="p-4 mb-4 bg-white border rounded shadow-sm border-black">
+            <div class="p-2 px-3 mb-3 rounded fw-bold text-white " style="background: linear-gradient(to right, #000000, #27b6f9);">
+                 Inicializar Git en el proyecto
+            </div>
+            <p class="small">Ubícate en la carpeta raíz del proyecto y ejecuta:</p>
+            <pre class="p-3 bg-dark text-light rounded font-monospace small">git init
+git add .
+git commit -m "Primer commit"</pre>
+            
+            <div class="p-2 border-start border-4 rounded small mt-2 bg-dark-subtle text-dark">
+                📌 Este primer commit guarda la versión inicial del proyecto.
+            </div>
+        </div>
+
+        <div class="p-4 mb-4 bg-white border rounded shadow-sm border-black">
+            <div class="p-2 px-3 mb-3 rounded fw-bold text-white" style="background: linear-gradient(to right, #000000, #2ab9ec);">
+                 Crear repositorio en GitHub
+            </div>
+            <ol class="list-group list-group-numbered border rounded shadow-sm">
+                <li class="list-group-item">Ingresar a GitHub.</li>
+                <li class="list-group-item">Hacer clic en <strong>New repository</strong>.</li>
+                <li class="list-group-item">Asignar un nombre al repositorio.</li>
+                <li class="list-group-item">seleccionar si sera publico o privado.</li>
+                <li class="list-group-item">crear el repositorio sin agregar README si el proyecto ya tiene archivos locales.</li>
+            </ol>
+        </div>
+
+        <div class="p-4 mb-4 bg-white border rounded shadow-sm border-black">
+            <div class="p-2 px-3 mb-3 rounded fw-bold text-white " style="background: linear-gradient(to right, #000000, #2da6f1);">
+                 Conectar proyecto local con GitHub
+            </div>
+            <p class="small">Copia la URL del repositorio creado y ejecuta:</p>
+            
+            <pre class="p-3 bg-dark text-light rounded font-monospace small mb-2">git remote add origin https://github.com/usuario/proyecto-bootstrap-adso.git
+git branch -M main
+git push -u origin main</pre>
+            
+            <div class="alert alert-danger bg-secondary-subtle border-0 text-black small mt-2" role="alert">
+                Cambia <span class="text-black fw-bold">usuario</span> y <span class="text-black fw-bold">proyecto-bootstrap-adso</span> por los datos reales del repositorio.
+            </div>
+        </div>
+</div>
+   </main>
+
+     <footer class="container-fluid bg-dark py-4 mt-5 border-top w-100">
+        <p class="text-center mb-2 text-white">© 2026 - Ronald Luna. Todos los derechos reservados.</p>
+        <hr class="shadow w-75 mx-auto text-white">
+        <p class="text-center mb-2">
+            <i class="bi bi-spellcheck me-5" style="font-size: 2rem; color: rgb(160, 158, 158);"></i>
+            <i class="bi bi-tools" style="font-size: 1.5rem; color: rgb(152, 150, 150);"></i>
+        </p>
+        <p class="text-center mb-0">
+            <a href="#" class="me-4 text-decoration-none" style="color: #a5a4a4;">fuentes</a>
+            <a href="#" class="text-decoration-none" style="color: #bab8b8;">modelos</a>
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller 3 - Ronald Luna</title>
+    <link rel="shortcut icon" href="../assets/img/61064105-animals-on-the-planet-animal-shelter-wildlife-sanctuary-world-environment-day-vector.jpg" type="image/x-icon">
+
+    <meta name="author" content="Ronald Fernando Luna Vidarte">
+    <meta name="description" content="Exploración">
+    <meta name="keywords" content="HTML, CSS, Maquetación, Taller 3, Desarrollo Web">
+
+    <meta name="theme-color" content="#000000">
+    <meta name="MobileOptimized" content="width">
+    <meta name="HandheldFriendly" content="true">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../assets/css/bootstrap.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-sm bg-black navbar-dark sticky-top">
+            <div class="container-fluid">  
+                <a class="navbar-brand" href="#">
+                    <i class="bi bi-leaf-fill" style="font-size: 2rem; color: rgb(51, 212, 97);"></i>
+                    <strong>APP</strong>Natural
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav w-100">
+                        <li class="nav-item">
+                            <a class="nav-link" href="tables.html">
+                                <i class="bi bi-table" style="font-size: 1rem; color: rgb(254, 254, 254);"></i>  tablas
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="forms.html">
+                                <i class="bi bi-menu-button-wide-fill" style="font-size: 1rem; color: rgb(248, 255, 252);"></i>  formularios
+                            </a>
+                        </li>
+                        <li class="nav-item">  
+                            <a class="nav-link" href="git_house.html">
+                                <i class="bi bi-gitlab" style="font-size: 1rem; color: rgb(242, 252, 244);"></i>  G_github
+                            </a>
+                        </li>
+                         <li class="nav-item ms-auto " style="border-radius: 10px; background: linear-gradient(to right, #12798b ,#017520);">  
+                            <a class="nav-link " href="../index.html">
+                               <strong class=""> <i class="bi bi-house-heart-fill " style="font-size: 1rem; color: rgb(255, 255, 255);"></i> Salir</strong>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mt-2">
+
+        <div class="row text-center justify-content-center">
+            <div class="col-12">
+                <div class="card mb-4 rounded-3 shadow-lg">
+                    <div class="card-body">
+                        <h2 class="h3 p-2 rounded shadow-lg fw-bold" style="background: linear-gradient(to right, #057f7f, #1a5329);color: #ffffff;">Tabla de clasificación animal</h2>
+                        <p class="card-text">Aquí veremos la variedad de especies y sus características...</p>
+                        <button type="button" class="btn btn-sm text-white" style="background-color: rgb(0, 0, 0);">Más información</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-responsive shadow rounded">
+            <table class="table table-striped table-hover align-middle mb-0">
+                <thead class="table-dark text-nowrap">
+                    <tr>
+                        <th>Nombre Común</th>
+                        <th>Nombre Científico</th>
+                        <th>Reino</th>
+                        <th>Filo</th>
+                        <th>Clase</th>
+                        <th>Orden</th>
+                        <th>Familia</th>
+                        <th>Hábitat</th>
+                        <th>Alimentación</th>
+                        <th>Estado (IUCN)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="fw-bold">León</td>
+                        <td class="fst-italic">Panthera leo</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Mammalia</td>
+                        <td>Carnivora</td>
+                        <td>Felidae</td>
+                        <td>Sabana africana</td>
+                        <td>Carnívoro</td>
+                        <td><span class="badge bg-warning text-dark">Vulnerable</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Águila Real</td>
+                        <td class="fst-italic">Aquila chrysaetos</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Aves</td>
+                        <td>Accipitriformes</td>
+                        <td>Accipitridae</td>
+                        <td>Montañas</td>
+                        <td>Carnívoro</td>
+                        <td><span class="badge bg-success">Preocupación menor</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Tiburón Blanco</td>
+                        <td class="fst-italic">Carcharodon carcharias</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Chondrichthyes</td>
+                        <td>Lamniformes</td>
+                        <td>Lamnidae</td>
+                        <td>Océanos</td>
+                        <td>Carnívoro</td>
+                        <td><span class="badge bg-warning text-dark">Vulnerable</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Cocodrilo del Nilo</td>
+                        <td class="fst-italic">Crocodylus niloticus</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Reptilia</td>
+                        <td>Crocodilia</td>
+                        <td>Crocodylidae</td>
+                        <td>Ríos y lagos</td>
+                        <td>Carnívoro</td>
+                        <td><span class="badge bg-success">Preocupación menor</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Rana Toro</td>
+                        <td class="fst-italic">Lithobates catesbeianus</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Amphibia</td>
+                        <td>Anura</td>
+                        <td>Ranidae</td>
+                        <td>Humedales</td>
+                        <td>Insectívoro</td>
+                        <td><span class="badge bg-success">Preocupación menor</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Elefante Asiático</td>
+                        <td class="fst-italic">Elephas maximus</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Mammalia</td>
+                        <td>Proboscidea</td>
+                        <td>Elephantidae</td>
+                        <td>Bosques tropicales</td>
+                        <td>Herbívoro</td>
+                        <td><span class="badge bg-danger">En peligro</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Ballena Azul</td>
+                        <td class="fst-italic">Balaenoptera musculus</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Mammalia</td>
+                        <td>Artiodactyla</td>
+                        <td>Balaenopteridae</td>
+                        <td>Océanos</td>
+                        <td>Planctívoro</td>
+                        <td><span class="badge bg-danger">En peligro</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Oso Polar</td>
+                        <td class="fst-italic">Ursus maritimus</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Mammalia</td>
+                        <td>Carnivora</td>
+                        <td>Ursidae</td>
+                        <td>Zonas árticas</td>
+                        <td>Carnívoro</td>
+                        <td><span class="badge bg-warning text-dark">Vulnerable</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Lobo Gris</td>
+                        <td class="fst-italic">Canis lupus</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Mammalia</td>
+                        <td>Carnivora</td>
+                        <td>Canidae</td>
+                        <td>Bosques y tundras</td>
+                        <td>Carnívoro</td>
+                        <td><span class="badge bg-success">Preocupación menor</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Chimpancé</td>
+                        <td class="fst-italic">Pan troglodytes</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Mammalia</td>
+                        <td>Primates</td>
+                        <td>Hominidae</td>
+                        <td>Selvas tropicales</td>
+                        <td>Omnívoro</td>
+                        <td><span class="badge bg-danger">En peligro</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Pingüino Emperador</td>
+                        <td class="fst-italic">Aptenodytes forsteri</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Aves</td>
+                        <td>Sphenisciformes</td>
+                        <td>Spheniscidae</td>
+                        <td>Antártida</td>
+                        <td>Piscívoro</td>
+                        <td><span class="badge bg-info text-dark">Casi amenazado</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Canguro Rojo</td>
+                        <td class="fst-italic">Osphranter rufus</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Mammalia</td>
+                        <td>Diprotodontia</td>
+                        <td>Macropodidae</td>
+                        <td>Zonas áridas</td>
+                        <td>Herbívoro</td>
+                        <td><span class="badge bg-success">Preocupación menor</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Mariposa Monarca</td>
+                        <td class="fst-italic">Danaus plexippus</td>
+                        <td>Animalia</td>
+                        <td>Arthropoda</td>
+                        <td>Insecta</td>
+                        <td>Lepidoptera</td>
+                        <td>Nymphalidae</td>
+                        <td>Campos y bosques</td>
+                        <td>Nectarívoro</td>
+                        <td><span class="badge bg-success">Preocupación menor</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Pulpo Común</td>
+                        <td class="fst-italic">Octopus vulgaris</td>
+                        <td>Animalia</td>
+                        <td>Mollusca</td>
+                        <td>Cephalopoda</td>
+                        <td>Octopoda</td>
+                        <td>Octopodidae</td>
+                        <td>Arrecifes de coral</td>
+                        <td>Carnívoro</td>
+                        <td><span class="badge bg-success">Preocupación menor</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Abeja Europea</td>
+                        <td class="fst-italic">Apis mellifera</td>
+                        <td>Animalia</td>
+                        <td>Arthropoda</td>
+                        <td>Insecta</td>
+                        <td>Hymenoptera</td>
+                        <td>Apidae</td>
+                        <td>Praderas y cultivos</td>
+                        <td>Nectarívoro</td>
+                        <td><span class="badge bg-secondary">Datos insuficientes</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Delfín Mular</td>
+                        <td class="fst-italic">Tursiops truncatus</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Mammalia</td>
+                        <td>Artiodactyla</td>
+                        <td>Delphinidae</td>
+                        <td>Aguas costeras</td>
+                        <td>Piscívoro</td>
+                        <td><span class="badge bg-success">Preocupación menor</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Tortuga Laúd</td>
+                        <td class="fst-italic">Dermochelys coriacea</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Reptilia</td>
+                        <td>Testudines</td>
+                        <td>Dermochelyidae</td>
+                        <td>Océanos abiertos</td>
+                        <td>Gelatinívoro</td>
+                        <td><span class="badge bg-warning text-dark">Vulnerable</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Koala</td>
+                        <td class="fst-italic">Phascolarctos cinereus</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Mammalia</td>
+                        <td>Diprotodontia</td>
+                        <td>Phascolarctidae</td>
+                        <td>Bosques de eucalipto</td>
+                        <td>Herbívoro</td>
+                        <td><span class="badge bg-warning text-dark">Vulnerable</span></td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">Guepardo</td>
+                        <td class="fst-italic">Acinonyx jubatus</td>
+                        <td>Animalia</td>
+                        <td>Chordata</td>
+                        <td>Mammalia</td>
+                        <td>Carnivora</td>
+                        <td>Felidae</td>
+                        <td>Matorrales secos</td>
+                        <td>Carnívoro</td>
+                        <td><span class="badge bg-warning text-dark">Vulnerable</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+    </main>
+
+    <footer class="bg-black py-4 mt-5 border-top">
+        <p class="text-center mb-2" style="color: #ffffff;">© 2026 - Ronald Luna. Todos los derechos reservados.</p>
+        <hr class="shadow w-75 mx-auto" style="color: #ffffff;">
+        <p class="text-center mb-2">
+            <i class="bi bi-spellcheck me-5" style="font-size: 2rem; color: rgb(160, 158, 158);"></i>
+            <i class="bi bi-tools" style="font-size: 1.5rem; color: rgb(152, 150, 150);"></i>
+        </p>
+        <p class="text-center mb-0">
+            <a href="#" class="me-4 text-decoration-none" style="color: #a5a4a4;">fuentes</a>
+            <a href="#" class="text-decoration-none" style="color: #bab8b8;">modelos</a>
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
